@@ -1,0 +1,94 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Impact', 'Arial Black', sans-serif; /* Bold font matching your image */
+}
+
+.hero {
+    height: 100vh;
+    width: 100%;
+    /* Replace the URL below with your actual image file name */
+    background: linear-gradient(rgba(139, 0, 0, 0.4), rgba(40, 0, 0, 0.6)), 
+                url(imz); 
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    overflow: hidden;
+}
+
+/* NAVIGATION AT THE TOP */
+.top-nav {
+    padding-top: 40px;
+}
+
+.top-nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    gap: 50px;
+    align-items: center;
+}
+
+.top-nav a {
+    text-decoration: none;
+    color: white;
+    font-size: 1.8rem;
+    letter-spacing: 2px;
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.7);
+}
+
+.yt-icon { width: 40px; }
+
+/* SLANTED BANNER POSITIONING */
+.banner-container {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    transform: translateY(-50%);
+    width: 100%;
+}
+
+.red-banner {
+    background: #8b0000;
+    display: flex;
+    align-items: center;
+    padding: 20px 60px;
+    width: fit-content;
+    border-top: 4px solid #1e90ff; /* Blue line from image */
+    border-bottom: 4px solid #1e90ff;
+    /* This creates the slanted cut on the right */
+    clip-path: polygon(0 0, 92% 0, 100% 100%, 0% 100%);
+}
+
+.seal {
+    width: 90px;
+    margin-right: 25px;
+}
+
+.banner-text h1 {
+    color: white;
+    font-size: 4rem;
+    line-height: 0.9;
+    margin: 0;
+}
+
+.banner-text p {
+    color: #e0e0e0;
+    font-size: 1.1rem;
+    font-family: Arial, sans-serif;
+    letter-spacing: 1px;
+}
+
+/* THE MINI BUTTON BELOW BANNER */
+.read-btn {
+    display: inline-block;
+    background: #600000;
+    color: white;
+    text-decoration: underline;
+    padding: 10px 20px;
+    margin-top: 20px;
+    margin-left: 180px;
+    font-size: 1rem;
+    font-weight: bold;
+}

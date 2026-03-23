@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | EDSA Revolution</title>
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background: #f0f2f5;
+            color: #1c1e21;
+            line-height: 1.6;
+        }
+        .hero {
+            background: linear-gradient(rgba(123, 0, 0, 0.85), rgba(0, 0, 0, 0.7)), url('Design.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: white;
+            padding: 100px 20px;
+            text-align: center;
+        }
+        .container { max-width: 1400px; margin: auto; padding: 50px 20px; }
+        
+        .mission-section {
+            background: white;
+            padding: 50px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            margin-bottom: 60px;
+            border-top: 8px solid #7b0000;
+            text-align: center;
+        }
+
+        /* The Grid: 4 in a row by default, 2 in a row on medium screens */
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr); 
+            gap: 25px;
+        }
+
+        @media (max-width: 1100px) {
+            .team-grid { grid-template-columns: 1fr 1fr; } /* Duo layout */
+        }
+        @media (max-width: 600px) {
+            .team-grid { grid-template-columns: 1fr; } /* Single column for phones */
+        }
+
+        .profile-card {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            border: 1px solid rgba(0,0,0,0.05);
+        }
+        .profile-card:hover { 
+            transform: translateY(-10px); 
+            box-shadow: 0 20px 40px rgba(123, 0, 0, 0.2);
+        }
+        
+        .profile-header {
+            background: #7b0000;
+            padding: 40px 20px;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            position: relative;
+        }
+        
+        /* Bigger, HD Profile Image */
+        .profile-img {
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 6px solid white;
+            margin-bottom: 20px;
+            box-shadow: 0 8px 15px rgba(0,0,0,0.3);
+            background: #eee;
+        }
+
+        .profile-body { padding: 30px; text-align: center; flex: 1; }
+        
+        .name { font-size: 22px; font-weight: 800; margin: 0; color: #7b0000; }
+        .course { font-size: 14px; color: #666; margin-bottom: 15px; font-weight: bold; }
+        
+        .role-container { margin-bottom: 20px; }
+        .role-tag {
+            display: inline-block;
+            background: #1e90ff;
+            color: white;
+            padding: 4px 12px;
+            border-radius: 25px;
+            font-size: 12px;
+            margin: 2px;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+        
+        .bio { font-size: 15px; color: #444; min-height: 80px; }
+        .fun-fact { color: #d63031; font-weight: bold; font-size: 13px; margin: 10px 0; }
+        
+        .quote {
+            font-style: italic;
+            color: #888;
+            margin-top: 20px;
+            padding: 15px;
+            background: #f9f9f9;
+            border-radius: 10px;
+            font-size: 13px;
+        }
+        
+        footer { background: #1c1e21; color: white; text-align: center; padding: 40px; margin-top: 50px; }
+    </style>
+</head>
+<body>
+
+    <section class="hero">
+        <h1 style="font-size: 3.5rem; margin-bottom: 10px;">The A-Team</h1>
+        <p style="font-size: 1.2rem; opacity: 0.9;">The Minds Behind the Digital Legacy<br> Preserving History through Digital Innovation</p>
+        <br>
+        <a href="index.html" style="color: #FFFF00; text-decoration: none; font-weight: bold; border: 2px solid #FFFF00; padding: 10px 25px; border-radius: 30px; transition: 0.3s;">BACK TO HOME</a>
+    </section>
+
+    <div class="container">
+        
+        <div class="mission-section">
+            <h2 style="font-size: 2.5rem; color: #7b0000;">Why We Built This</h2>
+            <p style="max-width: 800px; margin: auto; font-size: 1.1rem; color: #555;">
+                As BSIT students, we believe that technology is a powerful tool for storytelling. We created this website as a <strong>Historical Documentary Website Output</strong> to ensure that the spirit of the 1986 People Power Revolution remains accessible to our generation. We believe in using web development technology to preserve the "Laban" spirit and provide a clear, engaging timeline of the events that restored Philippine democracy.</p>
+        </div>
+
+        <div class="team-grid">
+            
+            <div class="profile-card">
+                <div class="profile-header">
+                    <img src="jam.jpg" alt="Jasmine" class="profile-img">
+                    <div class="name" style="color: white;">Jasmine Gail Bermudez</div>
+                </div>
+                <div class="profile-body">
+                    <div class="course">18 | BSIT-1E</div>
+                    <div class="role-container">
+                        <span class="role-tag">Programmer</span>
+                        <span class="role-tag">Researcher</span>
+                    </div>
+                    <p class="bio"> jack of all trade master of none <br> #007 sitio madera san rafael, bamban tarlac </p>
+                    <p class="fun-fact">tahimik</p>
+                    <div class="quote">"Pax et Bonum"</div>
+                </div>
+            </div>
+
+            <div class="profile-card">
+                <div class="profile-header" style="background: #1e90ff;">
+                    <img src="tam.jpg" alt="Tamara" class="profile-img">
+                    <div class="name" style="color: white;">Tamara Ylanna B. David</div>
+                </div>
+                <div class="profile-body">
+                    <div class="course">19 | BSIT-1E</div>
+                    <div class="role-container">
+                        <span class="role-tag" style="background: #7b0000;">Project Manager</span>
+                        <span class="role-tag" style="background: #7b0000;">Researcher</span>
+                    </div>
+                    <p class="bio">Pabigat<br>
+Single<br>
+0389, purok 3 Brgy. Alfonso Concepcion Tarlac</p>
+                    <p class="fun-fact">Never been touch, never been used but abused</p>
+                    <div class="quote">"Forged by judgment. Strengthened by truth.”</div>
+                </div>
+            </div>
+
+            <div class="profile-card">
+                <div class="profile-header">
+                    <img src="had.jpg" alt="Hadriel" class="profile-img">
+                    <div class="name" style="color: white;">Hadriel G. Tiglao</div>
+                </div>
+                <div class="profile-body">
+                    <div class="course">18 | BSIT-1E</div>
+                    <div class="role-container">
+                        <span class="role-tag">Assistant</span>
+                    </div>
+                    <p class="bio"> Taga luto ng Pancit Canton<br>
+Virgin pa<br>
+Ako lang ba Matcha lover dito?<br>
+St. John Village San Juan Concepcion Tarlac</p>           <p class="fun-fact">Matcha Lover | Single</p>
+                    <div class="quote">“Dreams will only stay dreams unless you act upon it”</div>
+                </div>
+            </div>
+
+            <div class="profile-card">
+                <div class="profile-header" style="background: #1e90ff;">
+                    <img src="drei.jpg" alt="Andrei" class="profile-img">
+                    <div class="name" style="color: white;">Andrei C. Bajo</div>
+                </div>
+                <div class="profile-body">
+                    <div class="course">18 | BSIT-1E</div>
+                    <div class="role-container">
+                        <span class="role-tag" style="background: #7b0000;">UI Designer</span>
+                    </div>
+                    <p class="bio">matcha lover<br> 
+may alagang posa <br>
+mahilig magbasa ng libro <br>
+nakikinig kay beabadoobee, laufey, kenshin, taylorswift, nikki<br>
+can match your vibe <br>
+mahilig mag solo travel<br>
+man of god <br>
+marunong dumiskarte sa buhay<br>
+virgin pa ata <br>
+single</p>
+                    <p class="fun-fact">Blood type: Medium Rare Dinuguan</p>
+                    <div class="quote">"Di ako sikat pero pangalan ko kalat."</div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <footer>
+        <p style="font-weight: bold; margin-bottom: 5px;">© 2026 EDSA by Group 2</p>
+        <p style="font-size: 13px; opacity: 0.7;">A Historical Documentary Website Output | BSIT 1-E</p>
+    </footer>
+
+</body>
+</html>
